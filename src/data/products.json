@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "title": "Laptop Gaming",
+    "description": "Laptop de alta gama para gaming y diseño",
+    "code": "LAP001",
+    "price": 1200,
+    "status": true,
+    "stock": 15,
+    "category": "Electrónica",
+    "thumbnails": []
+  },
+  {
+    "id": 2,
+    "title": "Mouse Inalámbrico",
+    "description": "Mouse ergonómico con batería de larga duración",
+    "code": "MOU002",
+    "price": 35,
+    "status": true,
+    "stock": 50,
+    "category": "Accesorios",
+    "thumbnails": []
+  },
+  {
+    "id": 3,
+    "title": "Teclado Mecánico",
+    "description": "Teclado mecánico RGB para gaming",
+    "code": "KEY003",
+    "price": 85,
+    "status": true,
+    "stock": 30,
+    "category": "Accesorios",
+    "thumbnails": []
+  },
+  {
+    "id": 4,
+    "title": "Monitor 27 pulgadas",
+    "description": "Monitor 4K con refresh rate de 144Hz",
+    "code": "MON004",
+    "price": 350,
+    "status": true,
+    "stock": 8,
+    "category": "Electrónica",
+    "thumbnails": []
+  },
+  {
+    "id": 5,
+    "title": "Webcam HD",
+    "description": "Cámara web 1080p con micrófono integrado",
+    "code": "WEB005",
+    "price": 45,
+    "status": false,
+    "stock": 0,
+    "category": "Accesorios",
+    "thumbnails": []
+  },
+  {
+    "id": 6,
+    "title": "Auriculares Bluetooth",
+    "description": "Auriculares inalámbricos con cancelación de ruido",
+    "code": "AUR006",
+    "price": 120,
+    "status": true,
+    "stock": 22,
+    "category": "Audio",
+    "thumbnails": []
+  },
+  {
+    "id": 7,
+    "title": "Almacenamiento SSD",
+    "description": "SSD de 1TB con velocidad de lectura ultrarrápida",
+    "code": "SSD007",
+    "price": 95,
+    "status": true,
+    "stock": 40,
+    "category": "Almacenamiento",
+    "thumbnails": []
+  },
+  {
+    "id": 8,
+    "title": "Tarjeta Gráfica",
+    "description": "GPU RTX 4070 para gaming y renderizado",
+    "code": "GPU008",
+    "price": 650,
+    "status": true,
+    "stock": 5,
+    "category": "Componentes",
+    "thumbnails": []
+  },
+  {
+    "id": 9,
+    "title": "Procesador Intel",
+    "description": "Procesador Intel i9 de última generación",
+    "code": "CPU009",
+    "price": 550,
+    "status": true,
+    "stock": 10,
+    "category": "Componentes",
+    "thumbnails": []
+  },
+  {
+    "id": 10,
+    "title": "Memoria RAM",
+    "description": "RAM DDR5 de 32GB para máximo rendimiento",
+    "code": "RAM010",
+    "price": 180,
+    "status": true,
+    "stock": 25,
+    "category": "Componentes",
+    "thumbnails": []
+  },
+  {
+    "id": 11,
+    "title": "Fuente de Poder",
+    "description": "Fuente 850W 80 Plus Gold certificada",
+    "code": "PSU011",
+    "price": 120,
+    "status": true,
+    "stock": 18,
+    "category": "Componentes",
+    "thumbnails": []
+  },
+  {
+    "id": 12,
+    "title": "Disipador CPU",
+    "description": "Cooler de aire para procesador con LED RGB",
+    "code": "CPU012",
+    "price": 65,
+    "status": true,
+    "stock": 35,
+    "category": "Refrigeración",
+    "thumbnails": []
+  },
+  {
+    "id": 13,
+    "title": "Caja ATX",
+    "description": "Gabinete con templado de vidrio y RGB",
+    "code": "CASE013",
+    "price": 110,
+    "status": true,
+    "stock": 12,
+    "category": "Gabinetes",
+    "thumbnails": []
+  },
+  {
+    "id": 14,
+    "title": "Mousepad Grande",
+    "description": "Mousepad XXL de goma antideslizante",
+    "code": "PAD014",
+    "price": 25,
+    "status": true,
+    "stock": 60,
+    "category": "Accesorios",
+    "thumbnails": []
+  },
+  {
+    "id": 15,
+    "title": "Cable HDMI",
+    "description": "Cable HDMI 2.1 de 2 metros para 8K",
+    "code": "CAB015",
+    "price": 15,
+    "status": true,
+    "stock": 100,
+    "category": "Cables",
+    "thumbnails": []
+  },
+  {
+    "id": 16,
+    "title": "Hub USB-C",
+    "description": "Hub con 7 puertos USB 3.0 y carga rápida",
+    "code": "HUB016",
+    "price": 55,
+    "status": true,
+    "stock": 20,
+    "category": "Accesorios",
+    "thumbnails": []
+  },
+  {
+    "id": 17,
+    "title": "Soporte Monitor",
+    "description": "Soporte ajustable para monitor de 24 a 32 pulgadas",
+    "code": "SUP017",
+    "price": 40,
+    "status": false,
+    "stock": 0,
+    "category": "Accesorios",
+    "thumbnails": []
+  },
+  {
+    "id": 18,
+    "title": "Pasta Térmica",
+    "description": "Pasta térmica de alta conductividad 5g",
+    "code": "THER018",
+    "price": 12,
+    "status": true,
+    "stock": 75,
+    "category": "Componentes",
+    "thumbnails": []
+  },
+  {
+    "id": 19,
+    "title": "Ventilador Case",
+    "description": "Ventilador RGB 120mm para gabinete",
+    "code": "FAN019",
+    "price": 22,
+    "status": true,
+    "stock": 45,
+    "category": "Refrigeración",
+    "thumbnails": []
+  },
+  {
+    "id": 20,
+    "title": "Bracket Monitor",
+    "description": "Brazo articluado para monitor ajustable",
+    "code": "BRA020",
+    "price": 75,
+    "status": true,
+    "stock": 14,
+    "category": "Accesorios",
+    "thumbnails": []
+  }
+]
